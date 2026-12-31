@@ -24,9 +24,3 @@ The metrics answer different questions. The scoring pool has no outcome labels. 
 ## What to test
 
 Randomly assign high-scoring customers to outreach or usual service. Compare 60-day churn and retained margin after contact and incentive costs. Check whether the model improves on targeting month-to-month customers alone before expanding.
-
-## Reproduce the analysis
-
-Use Python 3 with pandas, NumPy and scikit-learn. Keep the [training data](customer_retention_training.csv) and [unlabeled features](test_features.csv) beside the notebook. Run the last cell alone with the supplied [predictions](predictions.csv) to reproduce the dashboard summaries. Running the full notebook refits the models and overwrites the predictions. IDs are one-based row positions, so preserve the order of the features file.
-
-The notebook retains the original coursework and adds an outreach analysis. The optional split after tuning is not independent validation. The data is provided for this academic case study.
