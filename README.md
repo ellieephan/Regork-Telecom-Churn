@@ -1,6 +1,6 @@
-# Regork Telecom | Customer churn prediction
+# Regork Telecom | Customer Churn Prediction
 
-**Yen (Ellie) Phan** · University of Cincinnati · BANA 4080 Data Mining
+**Yen (Ellie) Phan** · University of Cincinnati · Data Mining
 
 If the retention team can contact 100 customers, who should it reach first? I compared three classifiers on 6,000 labeled records, then used a tuned random forest to rank 1,000 additional customers for a retention pilot.
 
@@ -8,11 +8,11 @@ If the retention team can contact 100 customers, who should it reach first? I co
 
 ![Historical churn by contract and the top 100 outreach scores](preview.svg)
 
-## What the ranking shows
+## What The Ranking Shows
 
 All 100 highest scores belong to month-to-month customers. Their mean score is **26.66%**, compared with **10.06%** across the full scoring pool. Expanding to 300 contacts brings the mean down to **21.13%**. The dashboard lets you change the outreach limit in increments of 50.
 
-## How I evaluated the models
+## How I Evaluated The Models
 
 | Objective | Model | Result |
 | --- | --- | --- |
@@ -21,6 +21,6 @@ All 100 highest scores belong to month-to-month customers. Their mean score is *
 
 The metrics answer different questions. The scoring pool has no outcome labels. Its scores do not measure actual departures or the effect of an offer.
 
-## What to test
+## What To Test
 
 Randomly assign high-scoring customers to outreach or usual service. Compare 60-day churn and retained margin after contact and incentive costs. Check whether the model improves on targeting month-to-month customers alone before expanding.
