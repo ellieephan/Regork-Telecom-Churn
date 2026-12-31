@@ -6,9 +6,9 @@ If the retention team can contact 100 customers, who should it reach first? I co
 
 [Interactive dashboard](https://ellieephan.github.io/Regork-Telecom-Churn/) · [Business report](https://ellieephan.github.io/Regork-Telecom-Churn/report.html) · [Python notebook](Yen_Phan_Telecom_Churn.ipynb)
 
-[![Who gets the first call? — 26.66% mean churn score](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Telecom)
+[![Who gets the first call? — 26.66% mean churn score](overview.svg)](https://ellieephan.github.io/Regork-Telecom-Churn/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Telecom)** · Expand any comparison below to stay on GitHub.
+**[Plan retention outreach](https://ellieephan.github.io/Regork-Telecom-Churn/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>Top 100</b> · 26.66% mean churn score</summary>
